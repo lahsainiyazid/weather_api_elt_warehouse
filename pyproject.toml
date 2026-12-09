@@ -1,0 +1,22 @@
+[project]
+name = "weather-etl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lahsaini Yazid", email = "lahsainitv@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.165.2",
+    "psycopg[binary]>=3.3.10",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+weather-etl = "weather_etl:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
