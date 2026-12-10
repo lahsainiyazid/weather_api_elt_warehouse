@@ -12,11 +12,11 @@ watermark:str="""
   CREATE TABLE IF NOT EXISTS bronze.watermark(
   pipeline_name text primary key, 
   last_id integer not null ,
-  last_timesamp timestamp not null,
+  last_timestamp timestamp not null,
   processed_at timestamp not null DEFAULT now()) ;
   ALTER TABLE bronze.watermark 
   add constraint time 
-  check (processed_at>=last_timesamp);
+  check (processed_at>=last_timestamp);
     """
 
 
