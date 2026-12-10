@@ -1,6 +1,6 @@
 import requests 
 from datetime import datetime,timedelta
-from params import params,url 
+from data.params import params,url 
 
 
 def fetch(start_date:datetime,end_date:datetime):
