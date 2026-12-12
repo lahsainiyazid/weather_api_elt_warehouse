@@ -3,7 +3,12 @@ from db.db_url import db_url
 
 
 
-create_silver_table:str
+create_silver_table:str="""
+   CREATE TABLE IF NOT EXISTS silver.weather
+   longitude numeric not null ,
+   latitude numeric not null ,
+
+    """
 
 
 
